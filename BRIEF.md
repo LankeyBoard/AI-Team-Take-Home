@@ -5,7 +5,7 @@
 **AI assistance:** Allowed, and we expect it. You own every line you submit. In the interview we will ask you to explain it and change it live, so use AI the way you would on the job.
 
 ## Context
-An LLM agent in our product needs to notify people (on channels like `general`, `alerts` and `ops`) through a downstream service that is unreliable. You are building the part of the system that sits between the agent and that service, exposed to the agent as an MCP tool(s).
+An LLM agent in our product needs to notify people (on channels like `general`, `alerts` and `ops`) through a downstream service that is unreliable. You are building the part of the system that sits between the agent and that service, exposed to the agent as MCP tool(s).
 
 The skeleton has a working MCP server with a single `hello` tool, there only to show what a tool looks like. It also has a flaky downstream client (`flaky_send`), an injectable clock and a seeded RNG. Read `downstream.py` to see how the service can fail.
 
